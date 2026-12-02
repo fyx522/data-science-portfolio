@@ -117,3 +117,51 @@ I generated spatial maps, time-series charts, correlation heatmaps, violin plots
 ### Small Practice Collection (Optional)
 These are my weekly coding exercises for the course, including data manipulation and plotting practice.
 Status: Completed
+---
+
+## Project 2 — Electric Vehicle Range in King County, Washington (CISC7204)
+**Team**: Fei Yuxin (MC663216) & Fei Yue (MC662131) · [Project proposal (Word)](CISC7204-Assgn01-PreliminaryProjectProposal.docx)
+
+**Visualization & Findings**:
+Using Washington State's official Electric Vehicle Population Data (294,193 registration records; King County subset of 141,971), I cleaned the data, one-hot encoded make and vehicle type, and compared linear, polynomial and ridge regression tuned with grid search and 5-fold cross-validation. Registrations rise to a peak in model year 2023 and TESLA leads the county by a wide margin. Linear regression explains 88.5% of the variance in electric range (R² = 0.885); polynomial features lift it to 0.920 and ridge to 0.927, and the tuned model reaches a test R² of 0.927 with almost no train–test gap.
+
+![Distribution of Model Year (2021–2026)](images/ev_model_year.png)
+*Figure 1: Distribution of model year in King County (2021–2026), with 2023 as the peak*
+
+![Distribution of Electric Range](images/ev_electric_range.png)
+*Figure 2: Distribution of electric range (30 bins), showing a strongly right-skewed range profile*
+
+![Top 10 Manufacturers](images/ev_top10_makes.png)
+*Figure 3: Top 10 manufacturers by registrations; TESLA dominates*
+
+![Actual vs Fitted Values of Linear Regression](images/ev_linear_kde.png)
+*Figure 4: KDE comparison of actual and fitted values of the linear regression (R² = 0.885)*
+
+![Actual vs Predicted Range on the Test Set](images/ev_test_predicted.png)
+*Figure 5: Actual vs predicted range on the test set for the tuned model (test R² = 0.927)*
+
+---
+
+## Project 3 — Breathing Unequal: PM2.5 in New York City's 59 Community Districts (CISC7204)
+**Team**: Fei Yuxin (MC663216) & Fei Yue (MC662131) · [Revised project proposal (Word)](CISC7204-Assgn02-RevisedProjectProposal.docx)
+
+**Visualization & Findings**:
+Using two official NYC Open Data datasets (Air Quality and Health Impacts; Population by Community Districts), I built a district × year panel for 2009–2024, applied 2010 census population weights and compared absolute and relative dispersion. Population-weighted PM2.5 fell from 10.90 to 6.54 µg/m³ (−40%), yet all 59 districts are still above the WHO guideline of 5 µg/m³. The spread narrowed in micrograms (SD 1.25 → 0.94) but not in proportion (CV 11.3% → 14.1%), and district PM2.5 correlates with traffic density (r = 0.62) and NO₂ (r = 0.90). Air quality and health vulnerability are different maps: the Bronx has the highest childhood asthma rate but is not the borough with the dirtiest air.
+
+![Citywide Trend of PM2.5 with All 59 District Trajectories](images/nyc_fig1_citywide_trend.png)
+*Figure 1: Population-weighted citywide PM2.5 with all 59 district trajectories, 2009–2024; the dashed line is the WHO guideline of 5 µg/m³*
+
+![Paired 2009 and 2024 District Values](images/nyc_fig2_dumbbell.png)
+*Figure 2: Paired 2009 (hollow) and 2024 (solid) values for the 12 cleanest and 12 dirtiest districts, coloured by borough*
+
+![Absolute vs Relative Dispersion](images/nyc_fig3_dispersion.png)
+*Figure 3: Absolute spread narrows while relative dispersion does not*
+
+![Traffic Density and NO₂ against PM2.5](images/nyc_fig4_traffic_no2.png)
+*Figure 4: Traffic density (left) and NO₂ (right) against district PM2.5; bubble size is population*
+
+![Population-Weighted Exposure by Borough](images/nyc_fig5_exposure.png)
+*Figure 5: Population-weighted PM2.5 by borough (left) and population mass against exposure (right)*
+
+![Borough-Level Asthma Cross-Check](images/nyc_fig6_health.png)
+*Figure 6: Borough-level cross-check of PM2.5 against asthma emergency-department visits for children*
