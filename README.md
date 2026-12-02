@@ -48,7 +48,7 @@ pip install pandas numpy matplotlib seaborn scipy pygam folium
 
 ## How to Run
 
-1. Open `cisc7204-class-f-team-01-code.ipynb` in Jupyter Notebook / JupyterLab.
+1. Open JupyterLab.
 2. Run all cells from top to bottom (**Run All**).
 3. After execution, the following output files are generated in the current working directory:
    - `01_Folium_Map_O3.html` — interactive map
