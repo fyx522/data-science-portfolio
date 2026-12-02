@@ -80,34 +80,34 @@ I am a student studying data science at the University of Macau. I am learning t
 **Visualization & Findings**:
 I generated spatial maps, time-series charts, correlation heatmaps, violin plots, boxplots and GAM models to examine the relationship between temperature and ozone concentration. The results reveal a non-linear relationship between temperature and ozone. Ozone concentration peaks around 25.21°C. Spatial distribution shows Tap Mun has the highest ozone level. Seasonal patterns exist, with autumn accounting for the largest share of ozone exceedance days. The Mann-Whitney U test confirms ozone levels are significantly different between heatwave days and normal days.
 
-![Spatial Heatmap of Average Ozone (O3) Concentration in Hong Kong](images/fig1_spatial_ozone.png)
+![Spatial Heatmap of Average Ozone (O3) Concentration in Hong Kong](images/01_Folium_Map_O3.jpg)
 *Figure 1: Spatial Heatmap of Average Ozone (O3) Concentration in Hong Kong*
 
-![Monthly Trend of Temperature vs Ozone (2020-2024)](images/fig2_monthly_trend.png)
+![Monthly Trend of Temperature vs Ozone (2020-2024)](images/02_Line_Temp_O3.png)
 *Figure 2: Monthly Trend of Temperature vs Ozone (2020-2024)*
 
-![Heatmap: Correlation between Temp, O3 and PM2.5](images/fig3_corr_heatmap.png)
+![Heatmap: Correlation between Temp, O3 and PM2.5](images/03_Correlation_Heatmap.png)
 *Figure 3: Heatmap: Correlation between Temp, O3 and PM2.5*
 
-![Violin Plot: Ozone Distribution on Heatwave vs Normal Days](images/fig4_violin_heatwave.png)
+![Violin Plot: Ozone Distribution on Heatwave vs Normal Days](images/04_Violin_Heatwave_03.jpg)
 *Figure 4: Violin Plot: Ozone Distribution on Heatwave vs Normal Days*
 
-![Boxplot: Ozone Distribution by Season](images/fig5_season_boxplot.png)
+![Boxplot: Ozone Distribution by Season](images/05_Boxplot_Season_O3.png)
 *Figure 5: Boxplot: Ozone Distribution by Season*
 
-![Seasonal Scatter Plots of Temperature to Ozone Relationship](images/fig6_season_scatter.png)
+![Seasonal Scatter Plots of Temperature to Ozone Relationship](images/06_Season_O3_Scatter.png)
 *Figure 6: Seasonal Scatter Plots of Temperature to Ozone Relationship*
 
-![Seasonal Lag Correlation between Temperature and Ozone](images/fig7_lag_corr.png)
+![Seasonal Lag Correlation between Temperature and Ozone](images/07_Seasonal_Lag_Correlation.png)
 *Figure 7: Seasonal Lag Correlation between Temperature and Ozone*
 
-![Proportion of Ozone Exceedance Days (>70 µg/m³) by Season](images/fig8_pie_exceedance.png)
+![Proportion of Ozone Exceedance Days (>70 µg/m³) by Season](images/08_Pie_Exceedance_Seanson.png)
 *Figure 8: Proportion of Ozone Exceedance Days (>70 µg/m³) by Season*
 
-![Non-linear Relationship: Max Temperature vs Ozone (GAM Fit)](images/fig9_gam_fit.png)
+![Non-linear Relationship: Max Temperature vs Ozone (GAM Fit)](images/09_GAM_Nonlinear_Fit.jpg)
 *Figure 9: Non-linear Relationship: Max Temperature vs Ozone (GAM Fit)*
 
-![Monthly Trends: Temperature vs O3 vs NO2 (NOx titration effect)](images/fig10_no2_trend.png)
+![Monthly Trends: Temperature vs O3 vs NO2 (NOx titration effect)](images/10_Monthly_Temp_O3_NO2.png)
 *Figure 10: Monthly Trends: Temperature vs O3 vs NO2 (NOx titration effect)*
 
 **Project Repository Link**: https://github.com/fyx522/data-science-project
