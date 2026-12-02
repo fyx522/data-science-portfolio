@@ -61,3 +61,59 @@ pip install pandas numpy matplotlib seaborn scipy pygam folium
 - **ACT 2 — Uncover the Pattern**: seasonal boxplot → seasonal temperature-O3 scatter → temperature lag correlation → pie chart of seasonal exceedance-day share.
 - **ACT 3 — Reveal the Mechanism**: GAM non-linear fit to locate the peak temperature → temperature/O3/NO2 monthly multi-line chart explaining the NOx titration effect → 30-day moving-average area chart.
 
+---
+permalink: /
+---
+# Data Science Portfolio
+**Name**: Fei Yuxin
+**Student ID**: MC663216
+
+## About Me
+I am a student studying data science at the University of Macau. I am learning to clean datasets, perform exploratory data analysis, build statistical models and create data visualizations with Python. I hope to turn raw data into understandable insights and keep improving my coding and analytical skills.
+
+## Technical Skills
+- Programming: Python (Pandas, NumPy, Matplotlib, Seaborn)
+- Tools: Jupyter Notebook, GitHub
+- Analysis: Data cleaning, exploratory analysis, data visualization, PCA, statistical hypothesis testing, GAM modelling
+
+
+**Visualization & Findings**:
+I generated spatial maps, time-series charts, correlation heatmaps, violin plots, boxplots and GAM models to examine the relationship between temperature and ozone concentration. The results reveal a non-linear relationship between temperature and ozone. Ozone concentration peaks around 25.21°C. Spatial distribution shows Tap Mun has the highest ozone level. Seasonal patterns exist, with autumn accounting for the largest share of ozone exceedance days. The Mann-Whitney U test confirms ozone levels are significantly different between heatwave days and normal days.
+
+![Spatial Heatmap of Average Ozone (O3) Concentration in Hong Kong](images/fig1_spatial_ozone.png)
+*Figure 1: Spatial Heatmap of Average Ozone (O3) Concentration in Hong Kong*
+
+![Monthly Trend of Temperature vs Ozone (2020-2024)](images/fig2_monthly_trend.png)
+*Figure 2: Monthly Trend of Temperature vs Ozone (2020-2024)*
+
+![Heatmap: Correlation between Temp, O3 and PM2.5](images/fig3_corr_heatmap.png)
+*Figure 3: Heatmap: Correlation between Temp, O3 and PM2.5*
+
+![Violin Plot: Ozone Distribution on Heatwave vs Normal Days](images/fig4_violin_heatwave.png)
+*Figure 4: Violin Plot: Ozone Distribution on Heatwave vs Normal Days*
+
+![Boxplot: Ozone Distribution by Season](images/fig5_season_boxplot.png)
+*Figure 5: Boxplot: Ozone Distribution by Season*
+
+![Seasonal Scatter Plots of Temperature to Ozone Relationship](images/fig6_season_scatter.png)
+*Figure 6: Seasonal Scatter Plots of Temperature to Ozone Relationship*
+
+![Seasonal Lag Correlation between Temperature and Ozone](images/fig7_lag_corr.png)
+*Figure 7: Seasonal Lag Correlation between Temperature and Ozone*
+
+![Proportion of Ozone Exceedance Days (>70 µg/m³) by Season](images/fig8_pie_exceedance.png)
+*Figure 8: Proportion of Ozone Exceedance Days (>70 µg/m³) by Season*
+
+![Non-linear Relationship: Max Temperature vs Ozone (GAM Fit)](images/fig9_gam_fit.png)
+*Figure 9: Non-linear Relationship: Max Temperature vs Ozone (GAM Fit)*
+
+![Monthly Trends: Temperature vs O3 vs NO2 (NOx titration effect)](images/fig10_no2_trend.png)
+*Figure 10: Monthly Trends: Temperature vs O3 vs NO2 (NOx titration effect)*
+
+**Project Repository Link**: https://github.com/fyx522/data-science-project
+**Status**: Completed
+
+---
+### Small Practice Collection (Optional)
+These are my weekly coding exercises for the course, including data manipulation and plotting practice.
+Status: Completed
