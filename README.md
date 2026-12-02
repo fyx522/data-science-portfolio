@@ -61,6 +61,3 @@ pip install pandas numpy matplotlib seaborn scipy pygam folium
 - **ACT 2 — Uncover the Pattern**: seasonal boxplot → seasonal temperature-O3 scatter → temperature lag correlation → pie chart of seasonal exceedance-day share.
 - **ACT 3 — Reveal the Mechanism**: GAM non-linear fit to locate the peak temperature → temperature/O3/NO2 monthly multi-line chart explaining the NOx titration effect → 30-day moving-average area chart.
 
-## GitHub URL
-
-https://github.com/cheng-zhaoyi/cisc7204-Class_F--Team_01
