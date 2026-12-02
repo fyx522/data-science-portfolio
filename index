@@ -1,0 +1,26 @@
+# Data Science Portfolio
+**Name**: Fei Yuxin
+**Student ID**: MC663216
+
+## About Me
+I am a student studying data science at the University of Macau. I am learning to clean datasets, perform exploratory data analysis, build statistical models and create data visualizations with Python. I hope to turn raw data into understandable insights and keep improving my coding and analytical skills.
+
+## Technical Skills
+- Programming: Python (Pandas, NumPy, Matplotlib, Seaborn)
+- Tools: Jupyter Notebook, GitHub
+- Analysis: Data cleaning, exploratory analysis, data visualization, PCA
+
+## Project Showcase
+### Project Name: CISC7204 Semester Data Science Project
+**Research Question**: Exploring the Correlation Between Temperature and Ozone Pollution: A Case Study of Hong Kong (2020–2024)
+
+**Visualization & Findings**:
+I created charts to explore the distribution of variables and correlations between features. The visualizations help identify key patterns and outliers in the dataset. The results show that [简单写你的发现，例如：some variables have strong positive correlation, while others show weak association].
+
+**Project Repository Link**: https://github.com/fyx522/data-science-portfolio
+**Status**: Completed
+
+---
+### Small Practice Collection (Optional)
+These are my weekly coding exercises for the course, including data manipulation and plotting practice.
+Status: Completed
